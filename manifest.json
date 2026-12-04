@@ -1,0 +1,28 @@
+{
+  "slug": "shopee-br-payout-tax-reconciler-pro",
+  "name": "shopee-br-payout-tax-reconciler-pro",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • Financial Operations & Compliance",
+  "pitch_summary": "Automates the reconciliation of Shopee settlement reports by calculating the exact net margin after applying the 14% commission, 6% FSS (Frete Grátis), and the R$ 3,00 fixed item fee per order. It flags discrepancies between expected payouts and actual bank deposits to prevent revenue leakage from hidden platform deductions.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "reconcile_order_payout",
+    "calculate_net_margin_post_fees",
+    "audit_settlement_discrepancies"
+  ],
+  "sample_payload": {
+    "order_sn": "240512ABC12345",
+    "gross_sale_amount": 150.0,
+    "is_frete_gratis_participant": true,
+    "fixed_fee_per_item": 3.0,
+    "shipping_fee_subsidy": 12.5,
+    "ads_cost_attribution": 4.5,
+    "currency": "BRL"
+  },
+  "scopes": [
+    "seller.order.read",
+    "seller.finance.read",
+    "seller.product.read"
+  ],
+  "payment_url": "https://buy.stripe.com/4gM4gBbsle0y8OgbAn9MY1e"
+}
